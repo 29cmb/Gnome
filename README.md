@@ -56,6 +56,8 @@ And for specifically pearls, you can configure what the counter shows
 - A loud sound when you're about to be kicked to limbo for being AFK
 - An option to hide private lobby advertisements
 
+### Credits
+Pe3ep - Certain code re-used from his mod, [Trident](https://github.com/Pe3ep/Trident). All usage is declared in-code with a comment.
 
 ---
 ###### Not affiliated with or endorsed by Mojang or Noxcrew!
