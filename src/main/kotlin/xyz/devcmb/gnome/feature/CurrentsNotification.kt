@@ -13,7 +13,8 @@ import xyz.devcmb.gnome.util.isOnIsland
 import xyz.devcmb.gnome.util.sendMessage
 import xyz.devcmb.gnome.util.withBold
 import java.time.Instant
-import java.time.LocalDateTime
+import java.time.OffsetDateTime
+import java.time.ZoneOffset
 import kotlin.reflect.KMutableProperty0
 
 class CurrentsNotification: GnomeFeature {
@@ -33,7 +34,7 @@ class CurrentsNotification: GnomeFeature {
             if(!isOnIsland() || !isOnFishing()) return@register
 
             val currentUnix = Instant.now().epochSecond
-            val currentMinute = LocalDateTime.now().minute
+            val currentMinute = OffsetDateTime.now(ZoneOffset.UTC).minute
 
             if(currentMinute == 0 && currentUnix > lastNotification + 120) {
                 lastNotification = currentUnix
