@@ -47,7 +47,7 @@ object FishingSpotInfo {
         if(spotCache.any { it.display == display }) return display
 
         val stock = StockLevel.entries.find {
-            lines.getOrNull(2)?.contains(it.displayText) ?: false
+            lines.getOrNull(2)?.equals("Stock: ${it.displayText}", true) ?: false
         } ?: return null
         val perkLines = lines.drop(4)
 
